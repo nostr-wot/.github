@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://nostr-wot.com/icon.svg" alt="Nostr WoT" width="80" />
+<img src="https://nostrwot.com/icon.svg" alt="Nostr WoT" width="80" />
 
 # Nostr WoT
 
@@ -8,9 +8,22 @@
 
 Tools for Nostr identity and signing, passkeys, Web of Trust, and connecting your browser to your phone signer.
 
-[Website](https://nostr-wot.com) · [Install the extension](https://chromewebstore.google.com/detail/nostr-wot-extension/gfmefgdkmjpjinecjchlangpamhclhdo) · [Documentation](https://github.com/nostr-wot/nostr-wot-extension/blob/main/docs/README.md) · [SDK](https://github.com/nostr-wot/nostr-wot-sdk)
+[Website](https://nostrwot.com) · [Install the extension](https://chromewebstore.google.com/detail/nostr-wot-extension/gfmefgdkmjpjinecjchlangpamhclhdo) · [Documentation](https://github.com/nostr-wot/nostr-wot-extension/blob/main/docs/README.md) · [SDK v4](https://nostrwot.com/docs/sdk)
 
 </div>
+
+## Try the Nostr WoT SDK
+
+How far is a reply author from someone you follow? Run the Web of Trust demo with Node.js 24. It uses a local sample graph, so you can try it without a Nostr account or a relay.
+
+```sh
+npx -y nostr-wot-sdk@4 demo --json
+```
+
+Alice follows Bob and Bob follows Carol. The result is two hops from Alice to Carol. [Change the graph in the playground](https://nostrwot.com/sdk/playground/index.html) or [build a TypeScript or React app](https://nostrwot.com/docs/sdk).
+
+- **Upgrading an app?** Follow the [v3 to v4 migration guide](https://github.com/nostr-wot/nostr-wot-sdk/blob/main/docs/package-migration.md) to update imports and handle unavailable data.
+- **Connecting an agent?** Start with the [read-only MCP server](https://nostrwot.com/sdk/agents.md) or the [machine-readable recipe catalog](https://nostrwot.com/sdk/sdk.json).
 
 ## What we build
 
