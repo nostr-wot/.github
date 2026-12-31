@@ -8,6 +8,8 @@
 
 Tools for Nostr identity and signing, passkeys, Web of Trust, and connecting your browser to your phone signer.
 
+Nostr WoT is an open-source project from Argentina led by [Leon Acosta](https://leonacosta.com) ([@leonacostaok](https://github.com/leonacostaok)) and [Fabricio Acosta](https://www.fabriok.ar) ([@Fabricio333](https://github.com/Fabricio333)).
+
 [Website](https://nostrwot.com) · [Install the extension](https://chromewebstore.google.com/detail/nostr-wot-extension/gfmefgdkmjpjinecjchlangpamhclhdo) · [Documentation](https://github.com/nostr-wot/nostr-wot-extension/blob/main/docs/README.md) · [SDK v4](https://nostrwot.com/docs/sdk)
 
 </div>
